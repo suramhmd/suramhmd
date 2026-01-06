@@ -11,7 +11,7 @@ I enjoy working close to the system level and building reliable environments.
 
 ## 🧠 Areas of Focus
 - Linux system administration
-- Cloud fundamentals (AWS)
+- AWS Architecture
 - Networking basics
 - Infrastructure & DevOps concepts
 
