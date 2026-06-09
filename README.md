@@ -1,7 +1,6 @@
 # Hi 👋 I'm Sura Mohammed
 
 🎓 Computer Science graduate  
-🏫 42 Amman student  
 ☁️ Junior DevOps & Cloud Enthusiast  
 
 I am passionate about **Linux systems, cloud computing, and DevOps fundamentals**.  
