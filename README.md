@@ -1,14 +1,14 @@
-# Hi 👋 I'm Sura Mohammed
+# Sura Daabis
 
-🎓 Computer Science graduate  
-☁️ Junior DevOps & Cloud Enthusiast  
+Computer Science graduate  
+Junior DevOps & Cloud Enthusiast  
 
 I am passionate about **Linux systems, cloud computing, and DevOps fundamentals**.  
 I enjoy working close to the system level and building reliable environments.
 
 ---
 
-## 🧠 Areas of Focus
+## Areas of Focus
 - Linux system administration
 - AWS Architecture
 - Networking basics
@@ -18,18 +18,17 @@ I enjoy working close to the system level and building reliable environments.
 
 ## 🛠 Technical Skills
 **Languages**
-- C
 - Bash
-- Dart
 
 **Systems & Tools**
 - Linux (Ubuntu, Debian)
 - Git & GitHub
 - AWS Architecture
+- DevOps
 
 ---
 
-## 📂 Notable Projects
+## Notable Projects
 
 ### 🔹 42 Amman Projects
 - **Libft** – Custom C standard library implementation  
@@ -43,12 +42,12 @@ I enjoy working close to the system level and building reliable environments.
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 - DevOps workflows & best practices
 - Cloud infrastructure concepts
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 - LinkedIn: https://www.linkedin.com/in/suramhmmd
 - Email: suradaabes@gmail.com
