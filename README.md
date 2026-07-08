@@ -16,7 +16,7 @@ I enjoy working close to the system level and building reliable environments.
 
 ---
 
-## 🛠 Technical Skills
+## Technical Skills
 **Languages**
 - Bash
 
